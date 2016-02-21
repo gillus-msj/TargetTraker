@@ -1,0 +1,22 @@
+TargetTracker	KEYWORD1
+TT_int16 KEYWORD1
+TT_int10 KEYWORD1
+TT_int8	KEYWORD1
+TT_bool	KEYWORD1
+process	KEYWORD2
+add	KEYWORD2
+set	KEYWORD2
+get	KEYWORD2
+getName	KEYWORD2
+getGroupName	KEYWORD2
+getType	KEYWORD2
+setGroup	KEYWORD2
+getGroup	KEYWORD2
+setReadOnly	KEYWORD2
+isReadOnly	KEYWORD2
+setPriority	KEYWORD2
+getPriority	KEYWORD2
+registerForValueChanged	KEYWORD2
+
+
+
