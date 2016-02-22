@@ -57,6 +57,9 @@ public:
 		// free array memory
 		delete [] data ;
 	}
+	uint8_t length() {
+		return size ;
+	}
 } ;
 #endif /* DYNAMICARRAY_H_ */
 
