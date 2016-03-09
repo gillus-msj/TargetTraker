@@ -14,7 +14,10 @@
 #include "Stack.h"
 #include "DynamicArray.h"
 #include <limits.h>
-#include <avr/wdt.h>	// watchdog, neede for the reset function
+
+#ifndef CORE_ESP8266_FEATURES_H
+#include <avr/wdt.h>	// watchdog, neede for the reset function on arduino, not on esp8266
+#endif
 
 //using namespace std;
 
@@ -55,10 +58,10 @@ static const char SEPARATORS_STR[4] = { VALUE_SEPARATOR, ATTRIBUTE_SEPARATOR, EO
 #define DISCOVERY_MSG_SIZE  		350
 #define UPDATE_MSG_SIZE 			100
 
-#define INT8_MAX   					255
-#define INT10_MAX 					1023
+#define UINT8_MAX   				255
+#define UINT10_MAX 					1023
 #define INT16_MAX 					32767
-#define INT_1024_MASK 				0x03FF
+#define UINT_1024_MASK 				0x03FF
 
 #define NOTIFY_MINI_INTERVAL		10
 
@@ -263,10 +266,10 @@ public:
 			maxTypeValue = INT16_MAX ;
 			break ;
 		case INT_1024 :
-			maxTypeValue = INT10_MAX ;
+			maxTypeValue = UINT10_MAX ;
 			break ;
 		case INT_256 :
-			maxTypeValue = INT8_MAX ;
+			maxTypeValue = UINT8_MAX ;
 			break ;
 		case BOOLEAN :
 			maxTypeValue = 1 ;

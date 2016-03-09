@@ -186,7 +186,7 @@ public:
 	TT_int10 ( int & attribute, const char * attributeName, const char * groupName = NO_GROUP )
 		: TargetAttribute ( &attribute, attributeName, groupName, INT_1024 )  {}
 
-	inline void set ( int value ) { TargetAttribute::set( value & INT_1024_MASK ) ; }
+	inline void set ( int value ) { TargetAttribute::set( value & UINT_1024_MASK ) ; }
 	inline int  get () { return TargetAttribute::get() ; }
 } ;
 

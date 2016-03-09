@@ -7,6 +7,12 @@
 
 #include "TargetTrackerInternal.h"
 
+#ifdef CORE_ESP8266_FEATURES_H
+// defined in Arduino, not on esp: create them just to compile
+int __heap_start ;
+int *__brkval = 0 ;
+#endif
+
 int freeRam () {
   extern int __heap_start, *__brkval; 
   int v; 
